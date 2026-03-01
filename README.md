@@ -1,2 +1,20 @@
-# paint
-A part MoonWalk project for processor rendering of text and vector paths based on Parley, FreeType and TinySkia
+# MoonPaint
+Крейт для CPU растеризации векторных путей и текста с поддержкой эмодзи основанный на **TinySkia**, **Parley** и **FreeType** разработанный как часть проекта MoonWalk с открытым исходным кодом под лицензией EPL 2.0
+
+# Возможности
+- Загрузка .otf и .ttf шрифтов
+- Лайаут и рендеринг текста с поддержкой COLRv0 и COLRv1 эмодзи
+- Векторные пути (кривые безье)
+- Векторные примитивы (Прямоугольник, круг, звезда и так далее)
+- Булевые операции
+- Откат на системные шрифты
+
+# Демонстрация текста
+<p align="center">
+  <img src="output/test_freetype.png" alt="FreeType" width="600">
+</p>
+
+# Демонстрация путей и булевых операций
+<p align="center">
+  <img src="output/test_vector.png" alt="Vector" width="600">
+</p>
